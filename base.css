@@ -31,3 +31,7 @@ header.hero nav.links a:hover{border-color:#fff;color:#fff}
 .channel{padding:0 0 18px;overflow:hidden}.channel img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;margin:0 0 14px}
 .channel h3,.channel p,.channel a{margin-left:18px;margin-right:18px}.channel a{display:inline-block}.channel p.sr{font-style:italic;margin-top:-6px}
 [hidden]{display:none!important}
+/* 2026-12-02 v3: clickable channel art/headings, hero crop */
+.channel a.ch-img{margin:0 0 14px;display:block;overflow:hidden}.channel a.ch-img img{margin:0}.channel a.ch-img img{transition:transform .25s}.channel a.ch-img:hover img{transform:scale(1.03)}
+.channel h3 a{margin:0;color:var(--ink);text-decoration:none}.channel h3 a:hover{color:var(--accent)}
+@media (min-width:601px){header.hero{background-position:center,center 72%}}
