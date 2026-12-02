@@ -27,3 +27,7 @@ header.hero nav.links a.primary{background:var(--accent);border-color:var(--acce
 header.hero nav.links a:hover{border-color:#fff;color:#fff}
 .about p{max-width:68ch}
 @media (max-width:600px){header.hero{min-height:70vh;background-position:center,42% 30%}.hero-inner{padding-bottom:28px}}
+/* 2026-12-02 v2: channel art, Serbian lines */
+.channel{padding:0 0 18px;overflow:hidden}.channel img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;margin:0 0 14px}
+.channel h3,.channel p,.channel a{margin-left:18px;margin-right:18px}.channel a{display:inline-block}.channel p.sr{font-style:italic;margin-top:-6px}
+[hidden]{display:none!important}

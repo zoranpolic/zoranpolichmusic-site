@@ -2,7 +2,8 @@
 // Only list videos that are already PUBLIC on YouTube (release rule, Zoran 2026-11-24).
 fetch('videos.json').then(r => r.json()).then(list => {
   const grid = document.getElementById('videos');
-  if (!list.length) { grid.innerHTML = '<p class="empty">New videos are on their way.</p>'; return; }
+  if (!list.length) return; // section stays hidden until a Public video is listed
+  document.getElementById('latest').hidden = false;
   for (const v of list) {
     const card = document.createElement('article');
     card.className = 'card';
