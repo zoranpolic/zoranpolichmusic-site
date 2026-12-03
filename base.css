@@ -35,3 +35,5 @@ header.hero nav.links a:hover{border-color:#fff;color:#fff}
 .channel a.ch-img{margin:0 0 14px;display:block;overflow:hidden}.channel a.ch-img img{margin:0}.channel a.ch-img img{transition:transform .25s}.channel a.ch-img:hover img{transform:scale(1.03)}
 .channel h3 a{margin:0;color:var(--ink);text-decoration:none}.channel h3 a:hover{color:var(--accent)}
 @media (min-width:601px){header.hero{background-position:center,center 72%}}
+/* 2026-12-03: links inside text sections */
+.about a{color:var(--accent)}
